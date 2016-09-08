@@ -18,11 +18,26 @@ MAP unifies notification management from a user’s perspective by allow user co
 This can be any _agent_ that issues notifications. Sources can either be from within MAP (i.e., MAP Topic Subscriptions, Alerts, Task Notifications, etc.) or external to MAP. 
 
 ### MAP Notification End-Points
-MAP offers various types of notification end-points which provide a well-defined target to which _notification sources_ can send notifications. For example,  a RESTful service end-point would allow notifications to be sent to a REST service. MAP also offers a user-specific _**email notification end-point**_, since email is such a common method of sending notifications. However, emails sent to this end-point's email address do not immediately show up in the individual's inbox. As noted above, MAP inserts a level of indirection. The Notification End-Points create a MAP Notification Object for each inbound notification they receive. 
+MAP offers various types of notification end-points which provide a well-defined target to which _notification sources_ can send notifications. For example,  a RESTful service end-point would allow notifications to be sent to a REST service. MAP also offers a user-specific _**email notification end-point**_, since email is such a common method of sending notifications. However, emails sent to this end-point's email address do not immediately show up in the individual's inbox. As noted above, MAP inserts a level of indirection. The _Notification End-Points_ create a _MAPNotificationObject_ for each inbound notification they receive. 
 
-### MAP Notification Object
-The _MAP Notification Object_ contains the content of the notification as well as meta-data about that notification (e.g., notification source, arrival time stamp). 
+###MAPNotificationObject
+The _MAPNotificationObject_ contains the content of the notification as well as meta-data about that notification (e.g., notification source, arrival time stamp). 
 
-### MAP Notification Handling
+###MAP Notification Handling
+A _**MAPNotificationHandler**_ _notices_ when a new MAPNotificationObject is created (the exact method of noticing is TBD). The handler uses meta-data extracted from the MAPNotificationObject in conjunction with the MAP user-defined notification policies to determine how to handle the inbound notification. 
 
-## Notification End-Point
+###MAP Notification Policy Management
+MAP provides a set of default notification policies that may be changed or extended by MAP users. These policies allow control over _**delivery venue**_, _**message-aggregation**_, and _**delivery schedule**_.
+
+####Delivery Venue
+This indicates where the notification should be delivered by the _MAPNotificationDispatcher_. Note that due to _message aggregation options_, the number of notifications actually delivered can be less than the number of inbound notifications received. Also, multiple _delivery venues_ can be specified for the same inbound notification. The _message aggregation option_ and _delivery schedule_ can be different for each _delivery venue_.
+
+####Message Aggregation Options :
+*    1-to-1 - a notification is delivered for each inbound notification received 
+* Aggregate-by-time -- all inbound notifications received within the specified time-interval (hour, day, week, month) are aggregated into a single outbound "digest" notification. 
+* Aggregate-by-message-count -- all inbound notifications are aggregated into a single outbound "digest" notification until the specified number of inbound messages have been received. 
+
+####Delivery Schedule
+*    As soon as available
+*    At specific times
+*    
