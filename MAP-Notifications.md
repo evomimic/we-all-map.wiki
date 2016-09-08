@@ -30,7 +30,7 @@ A _**MAPNotificationHandler**_ _notices_ when a new MAPNotificationObject is cre
 MAP provides a set of default notification policies that may be changed or extended by MAP users. These policies allow control over _**delivery venue**_, _**message-aggregation**_, and _**delivery schedule**_.
 
 ####Delivery Venue
-This indicates where the notification should be delivered by the _MAPNotificationDispatcher_. Note that due to _message aggregation options_, the number of notifications actually delivered can be less than the number of inbound notifications received. Also, multiple _delivery venues_ can be specified for the same inbound notification. The _message aggregation option_ and _delivery schedule_ can be different for each _delivery venue_.
+This indicates where the notification should be delivered by the _MAPNotificationDispatcher_. Examples of delivery venues are shown in the architecture diagram. The MAP Portals themselves provide notification delivery venues. Note that due to _message aggregation options_, the number of notifications actually delivered can be less than the number of inbound notifications received. Also, multiple _delivery venues_ can be specified for the same inbound notification. The _message aggregation option_ and _delivery schedule_ can be different for each _delivery venue_.
 
 ####Message Aggregation Options :
 *    1-to-1 - a notification is delivered for each inbound notification received 
@@ -40,4 +40,4 @@ This indicates where the notification should be delivered by the _MAPNotificatio
 ####Delivery Schedule
 *    _As soon as available_ -- Note the time at which a notification becomes available depends on the message aggregation option. For example, a once per day aggregate-by-time notification only becomes available to be delivered once per day.
 *    _At specific times_ -- Allows a specific schedule to be set up for this delivery venue.
-*    _Never_ -- (this option is not strictly required. Simply omitting a delivery venue will result in notifications never being delivered to that venue. However, the never option is included to provide a simple enable/disable for an delivery venue without losing its other settings.   
+*    _Never_ -- this option is not strictly required. Simply omitting a delivery venue will result in notifications never being delivered to that venue. However, the _never_ option is included to provide a simple enable/disable for a _delivery venue_ without losing its other settings.  
