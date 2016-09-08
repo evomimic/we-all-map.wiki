@@ -1,12 +1,12 @@
-# Values Expressed:
+## Values Expressed:
 - User-Control over Notifications
 - Pull-rather-than-Push
 
-# Design Principles:
+## Design Principles:
 - User-Centered Design
 - Multi-Channel Notification Management
 
-# Overview:
+## Overview:
 
 It is easy to get over-loaded and distracted by the volume of notification messages – principally email. Some sources of notifications (e.g., forums) allow some notifier-side control on the frequency of messages (e.g., 1 per notification, 1 per day, 1 per week, 1 per X number of messages), but such options are only offered by a small number of notification sources. For all other sources, the user has no options. This violates the MAP’s _user-centered design principle_. 
 
