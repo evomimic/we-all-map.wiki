@@ -38,6 +38,6 @@ This indicates where the notification should be delivered by the _MAPNotificatio
 * Aggregate-by-message-count -- all inbound notifications are aggregated into a single outbound "digest" notification until the specified number of inbound messages have been received. 
 
 ####Delivery Schedule
-*    As soon as available
-*    At specific times
-*    
+*    _As soon as available_ -- Note the time at which a notification becomes available depends on the message aggregation option. For example, a once per day aggregate-by-time notification only becomes available to be delivered once per day.
+*    _At specific times_ -- Allows a specific schedule to be set up for this delivery venue.
+*    _Never_ -- (this option is not strictly required. Simply omitting a delivery venue will result in notifications never being delivered to that venue. However, the never option is included to provide a simple enable/disable for an delivery venue without losing its other settings.   
