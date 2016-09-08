@@ -14,11 +14,15 @@ MAP unifies notification management from a user’s perspective by allow user co
 
 ![Figure 1. MAP Notifications Architecture](https://github.com/evomimic/we-all-map/blob/master/MAP%20Notifications%20Architecture.png)
 
+### Notification Sources
+This can be any _agent_ that issues notifications. Sources can either be from within MAP (i.e., MAP Topic Subscriptions, Alerts, Task Notifications, etc.) or external to MAP. 
 
-## MAP Notification Object
+### MAP Notification End-Points
+MAP offers various types of notification end-points which provide a well-defined target to which _notification sources_ can send notifications. For example,  a RESTful service end-point would allow notifications to be sent to a REST service. MAP also offers a user-specific _**email notification end-point**_, since email is such a common method of sending notifications. However, emails sent to this end-point's email address do not immediately show up in the individual's inbox. As noted above, MAP inserts a level of indirection. The Notification End-Points create a MAP Notification Object for each inbound notification they receive. 
 
+### MAP Notification Object
+The _MAP Notification Object_ contains the content of the notification as well as meta-data about that notification (e.g., notification source, arrival time stamp). 
 
-## Sources of Notification
+### MAP Notification Handling
 
 ## Notification End-Point
-MAP offers an _**email notification end-point**_, since email is such a common method of sending notifications. However, emails sent to this end-point do not immediately show up in the individual's inbox. As noted above, MAP inserts a level of indirection.  
