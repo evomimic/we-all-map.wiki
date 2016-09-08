@@ -12,9 +12,7 @@ It is easy to get over-loaded and distracted by the volume of notification messa
 
 MAP unifies notification management from a user’s perspective by allow user control over the sources of notification, the frequency of notification and the medium for notification. MAP adds a layer of indirection between the notification source and the notification delivery. Within this layer, user-specified notification policies can be enforced.
 
-The following picture depicts the MAP Notification Architecture.
-
-
+![Figure 1. MAP Notifications Architecture](https://github.com/evomimic/we-all-map/blob/master/MAP%20Notifications%20Architecture.png)
 
 
 ## MAP Notification Object
