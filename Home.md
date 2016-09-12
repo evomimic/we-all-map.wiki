@@ -13,6 +13,6 @@ What is the We-All-MAP?
 *    That consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
 *    All focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
-The We-All-MAP design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Values-of-the-MAP).
+The _We-All-MAP_ design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Values-of-the-MAP).
 
 
