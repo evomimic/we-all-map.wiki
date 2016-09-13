@@ -17,5 +17,8 @@ The _We-All-MAP_ design, implementation, and deployment is aligned with [MAP Cor
 
 #MAP Conceptual Architecture
 
+The intent of the MAP architecture is to provide a shared platform that supports each of the transformations identified in the Spiral Change Model. identifiedenable the emergence of evolutionary, offering dynamic registration and interconnection of RESTful services. 
+The foundation of MAP is a based on holons (ref) and holarachies.
+
 
 
