@@ -6,7 +6,7 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP). 
 * _**Organizational Well-Being**_ (healthy, conscious, life-affirming organizations)
 * _**Global Well-Being**_ (interconnected Whole-Earth Living Systems)
 
-What is the We-All-MAP?
+## What is the We-All-MAP?
 * A _**computing and application services platform**_ comparable in power, sophistication, and reach to that enjoyed by Fortune 100 companies... in service to evolutionaries 
 * A platform that enables the emergence of new _**planetary enterprises**_ each a bold endeavor… 
 *    That is shaped by a consciously selected _**memetic signature**_
@@ -14,5 +14,8 @@ What is the We-All-MAP?
 *    All focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
 The _We-All-MAP_ design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Values-of-the-MAP).
+
+#MAP Conceptual Architecture
+
 
 
