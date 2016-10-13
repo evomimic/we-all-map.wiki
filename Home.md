@@ -22,7 +22,7 @@ The intent of the MAP architecture is to provide a shared platform that supports
 ![Spiral Change Model](https://github.com/evomimic/we-all-map/blob/master/SpiralChangeModel.png) 
 
 
-identify and enable the emergence of evolutionary, offering dynamic registration and interconnection of RESTful services. 
+identify and enable the emergence of evolutionary enterprises, offering dynamic registration and interconnection of RESTful services. 
 The foundation of MAP is a based on holons (ref) and holarachies.
 
 
