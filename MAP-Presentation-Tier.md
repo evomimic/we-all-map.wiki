@@ -3,6 +3,7 @@
 ##Design Principles:
 * Mobile-First -- User experience designs target mobile-devices first, computing devices second. This implies simple, elegant use of screen real-estate and task-oriented flows.
 * Dynamic UI Generation -- the user experience is dynamically generated at run-time, rather than static html pages or even static forms. 
+* Ontology-Driven -- An ontology rooted in the core concepts of Holons and Holon Relationships (HRel) allows "reflection" to be used to automatically generate the user experience. The Holon-Ontology is extensible via specialization and aggregation, with explicit control over inheritance, deletion-semantics, cloning-semantics, cardinalities, etc. Visualizers (elaborated below) can be associated at different levels of the specialization holarchy. This allows a highly extensible and easily evolvable user experience. Default visualizers are available for ALL new holons, providing automatic rendering of those holons -- while preserving the ability to create highly specialized, halon-type-specific visualizations.
 * Separation of Concerns -- Presentation-tier logic focuses solely on user presentation and interaction, not process logic or data management.
 
 
