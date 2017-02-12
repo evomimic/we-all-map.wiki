@@ -15,12 +15,11 @@ _**Visualizers**_ specify one or more_ ModelInterfaces_ which, collectively, det
 Each _ModelInterface_ is a JSON Schema (RDF Named Graph?) specifying the content that a Holon can generate. The means by which the JSON document conforming to the _ModelInterface_ is generated is encapsulated within the Holon. 
 
 Presentation of Model Content is parametrically driven by Visualizer _Properties_. Visualizer Property values are derived from the following:
-
-•	Default property values specified by the Visualizer
-•	Specialization of Visualizers (inheritance hierarchy)
-•	Presentation Device Parameters (form factors)
-•	Presentation state (e.g., window size)
-•	Personalization
-•	Locale (country/language)
-•	Rules
+* Default property values specified by the Visualizer
+* Specialization of Visualizers (inheritance hierarchy)
+* Presentation Device Parameters (form factors)
+* Presentation state (e.g., window size)
+* Personalization
+* Locale (country/language)
+* Rules
 A _decisionTask_ is used to derive Visualizer Property values.
