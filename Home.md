@@ -7,7 +7,7 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) i
 * _**Global Well-Being**_ (interconnected Whole-Earth Living Systems)
 
 ## What is the MAP?
-* A _**computing and application services platform in service to evolutionaries 
+* A _computing and application services platform_ in service to evolutionaries 
 * A platform that enables the emergence of new _**planetary enterprises**_ each a bold endeavor… 
 *    That is shaped by a consciously selected _**memetic signature**_
 *    That consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
