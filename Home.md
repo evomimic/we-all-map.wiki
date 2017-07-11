@@ -1,19 +1,19 @@
-# Welcome to the We-All-Map wiki!
+# Welcome to the MAP wiki!
 
-This project is devoted to manifesting the _Memetic Activation Platform_ (MAP). This work is being done  in support of the _Global Well-Being Alliance_ in order to enable the planetary shift necessary to address our planetary crises by fostering 
+This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) in order to enable the planetary shift necessary to address our planetary crises by fostering 
 * _**Personal Well-Being**_ (in body, mind, and spirit)
 * _**Collective Well-Being**_ (in families, tribes, nations, world, all life forms)
 * _**Organizational Well-Being**_ (healthy, conscious, life-affirming organizations)
 * _**Global Well-Being**_ (interconnected Whole-Earth Living Systems)
 
-## What is the We-All-MAP?
-* A _**computing and application services platform**_ comparable in power, sophistication, and reach to that enjoyed by Fortune 100 companies... in service to evolutionaries 
+## What is the MAP?
+* A _**computing and application services platform in service to evolutionaries 
 * A platform that enables the emergence of new _**planetary enterprises**_ each a bold endeavor… 
 *    That is shaped by a consciously selected _**memetic signature**_
 *    That consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
 *    All focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
-The _We-All-MAP_ design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Values-of-the-MAP).
+The _MAP_ design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Values-of-the-MAP).
 
 #MAP Conceptual Architecture
 
