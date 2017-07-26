@@ -1,4 +1,4 @@
-##Values Expressed:
+## Values Expressed:
 * User-Centric Identity
 
 ##Design Principles:
