@@ -1,11 +1,11 @@
 ## Values Expressed:
 * User-Centric Identity
 
-##Design Principles:
+## Design Principles:
 * Single Sign On (SSO)
 * Two-Stage Account Verification
 
-##Overview:
+## Overview:
 
 MAP requires its own identity management solution, in order to offer the privacy protections required by the MAP principles and because identities are so fundamental to crypto-agreements and information sharing.
 MAP identity supports single-sign-on.
