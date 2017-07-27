@@ -2,7 +2,7 @@ The design, implementation, deployment and operation of the MAP are committed to
 
 __**Holonic Structure**__ --  The ontology of the MAP is based on **_holons_** and _**holon relationships**_. At this abstract level, holons and relationships form a node/link structure (graph) that is subject to a variety of visualizations drawing on graph theory. 
 
-Self-Describing -- holons and holon relationships carry their own descriptions. 
+_**Self-Describing**_ -- holons and holon relationships carry their own descriptions. 
 
 __**Every relationship is reciprocal**__ -- This principle is based on the fundamental interconnectedness of all differentiated forms. For any relationship, R, between two holons, H1 and H2, adding H2 to the relationship with H1, simultaneously adds H1 to the relationship with H2. For example, if an _Agent_ signs a _Declaration_, that _Agent_ is added to the _set of Agents_ who have signed the _Declaration_ and that _Declaration_ is added to the _set of Declarations_ that the _Agent_ has signed. Note that saying the relationship is populated is a separate matter from whether and to whom that relationship is visible. The _**visibility**_ of these relationships is subject to _authorization policies_ and _agreements_.
 
