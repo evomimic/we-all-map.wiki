@@ -13,7 +13,7 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) i
 *    That consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
 *    All focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
-The _MAP_ design, implementation, and deployment is aligned with [MAP Core Values](/we-all-map/wiki/Core-Principles-of-the-MAP).
+The _MAP_ design, implementation, and deployment is aligned with [MAP Core Principles](https://github.com/evomimic/we-all-map/wiki/Core-Principles-of-the-MAP).
 
 ##MAP Conceptual Architecture
 
@@ -24,5 +24,4 @@ The intent of the MAP architecture is to provide a shared platform that supports
 
 identify and enable the emergence of evolutionary enterprises, offering dynamic registration and interconnection of RESTful services. 
 The foundation of MAP is a based on holons (ref) and holarachies.
-
 
