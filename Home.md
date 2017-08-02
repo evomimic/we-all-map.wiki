@@ -15,7 +15,7 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) i
 
 The _MAP_ design, implementation, and deployment is aligned with [MAP Core Principles](https://github.com/evomimic/we-all-map/wiki/Core-Principles-of-the-MAP).
 
-##MAP Conceptual Architecture
+## MAP Conceptual Architecture
 
 The intent of the MAP architecture is to provide a shared platform that supports each of the transformations identified in the _**Spiral Change Model**_:
 
