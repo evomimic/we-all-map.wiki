@@ -16,7 +16,9 @@ The preponderance of applications on the internet (Facebook, Amazon, Netflix, Go
 Typically, the registration process involves establishing a _UserId_. The very terminology used here is symptomatic of the problem, because it objectifies complex, multi-dimensional people, equating their identity with their very narrow role as “users” of the application.
 (Actually, your _application-centric identity_ starts even before you register for an account through the use of cookies).
 
-If an individual interacts with multiple such applications, information about them is fragmented into each of these applications' identity stores. Individuals have limited control over what information is gathered, how it is used and/or who it is shared with. Increasingly, applications are using ever-more sophisticated techniques for using the information they have gathered about a person to push recommendations, products, or services at them. The burden of keeping such information consistent, accurate and up-to-date across their various application-centric identities falls to the individual (i.e., by updating each profile individually). 
+If an individual interacts with multiple such applications, information about them is fragmented into each of these applications' identity stores. The burden of keeping such information consistent, accurate and up-to-date across their various application-centric identities falls to the individual (i.e., by updating each profile individually). 
+
+Individuals have limited control over what information is gathered, how it is used and/or who it is shared with. Increasingly, applications are using ever-more sophisticated techniques for using the information they have gathered about a person to push recommendations, products, or services at them. 
 
 Simply stated, _**my identity is not mine**_. It is a fractured identity distributed over a plethora of application-specific identities over which I have very limited control. 
 
