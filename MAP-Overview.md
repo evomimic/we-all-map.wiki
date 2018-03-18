@@ -2,6 +2,7 @@ The _**Memetic Activation Platform**_ (_MAP_) is a platform supporting emergence
 
 ![Planetary Change Architecture](https://github.com/evomimic/we-all-map/blob/master/images/PlanetaryChangeArchitecture.png)
 
+
 1. _Agents Registry_, 
 2. _Global Meme Pool_, 
 3. _Services Registries_, 
