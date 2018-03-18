@@ -1,6 +1,6 @@
 The _**Memetic Activation Platform**_ (_MAP_) is a platform supporting emergence of new social, technical, and economic architectures. As depicted in the following image, MAP consists of four major elements: 
 
-
+![Planetary Change Architecture](https://github.com/evomimic/we-all-map/blob/master/images/PlanetaryChangeArchitecture.png)
 
 1. _Agents Registry_, 
 2. _Global Meme Pool_, 
