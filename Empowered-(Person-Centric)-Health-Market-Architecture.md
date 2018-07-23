@@ -1,3 +1,5 @@
+**This page has been moved to the /evomimic/holo-health repository.**
+
 # Overview
 
 This document presents a high-level view of an _Application Architecture_ that supports the emergence of _**person-centric healthcare ecosystems**_ on top of a _holochain_ based infrastructure.
