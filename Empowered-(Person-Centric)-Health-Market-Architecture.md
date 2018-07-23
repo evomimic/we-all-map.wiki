@@ -4,8 +4,9 @@ This document presents a high-level view of an _Application Architecture_ that s
 
 ## Goals
    1. Put individuals in charge of their own healthcare data and their healthcare decisions.
-   2. Create an _**empowered health market**_ by enabling _HealthCare_ providers to offer health services (both online and in-person) that can be easily discovered and privately subscribed to by individuals.
-   3. Support traditional _currency-for-service_ flows while also allowing an open-ended set of _agreement types_ to be used to support alternative reciprocal value flows (e.g., _alternative currencies_, _barter_, or _gift economy_). 
+   1. 
+   1. Create an _**empowered health market**_ by enabling _HealthCare_ providers to offer health services (both online and in-person) that can be easily discovered and privately subscribed to by individuals.
+   1. Support traditional _currency-for-service_ flows while also allowing an open-ended set of _agreement types_ to be used to support alternative reciprocal value flows (e.g., _alternative currencies_, _barter_, or _gift economy_). 
 
 
 ## Guiding Principles
