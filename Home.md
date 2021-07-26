@@ -11,7 +11,7 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) i
 * A platform that enables the emergence of new _**planetary enterprises**_. Where each _enterprise_ is:  
   *    Shaped by a consciously selected _**memetic signature**_
   *    Consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
-*    All focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
+*    Focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
 The _MAP_ design, implementation, and deployment is aligned with [MAP Core Principles](https://github.com/evomimic/we-all-map/wiki/Core-Principles-of-the-MAP).
 
