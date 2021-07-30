@@ -5,7 +5,7 @@ The _**Memetic Activation Platform**_ (_MAP_) is a platform supporting emergence
 
 1. _Agents Registry_, 
 2. _Global Meme Pool_, 
-3. _Services Registries_, 
+3. _Service Registries_, 
 4. _Resource Pool_. 
 
 _Agents_ (people and organizations) can put themselves on the MAP by establishing a primary identity (a _decentralized ID_ (DID) owned only by them). Agents are self-organized into _AgentSpaces_, where membership in an _AgentSpace_ is signified by an _agreement_ recorded in both the individual's and the AgentSpace's HoloChains. All agent data is self-sovereign and only revealed to _AgentSpaces_ by permission of the disclosing agent per the shared _agreement_. 
