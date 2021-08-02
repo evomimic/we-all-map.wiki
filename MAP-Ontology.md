@@ -4,8 +4,9 @@ A key inspiration for the MAP Ontology came from Mansoor Vakili's observations o
 The result (so far) is a layered ontology that is highly abstract at its core and progressively becomes more concrete. 
 
 ## Level 0 Holons
-
+![](https://github.com/evomimic/we-all-map/blob/master/images/HolonOntology.png)
 
 ## Level 1 Agents, Services, Memes, Resources
+![](https://github.com/evomimic/we-all-map/blob/master/images/MAP-ServiceOntology.png)
 
 ## Level 2+ Specializations of Level 1+ 
