@@ -5,6 +5,7 @@ The result (so far) is a layered ontology that is highly abstract at its core an
 
 ## Level 0 Holons
 
+
 ## Level 1 Agents, Services, Memes, Resources
 
 ## Level 2+ Specializations of Level 1+ 
