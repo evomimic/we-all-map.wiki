@@ -1,6 +1,6 @@
 The design, implementation, deployment and operation of the MAP are committed to being aligned with the following principles.
 
-__**Holonic Structure**__ --  The base (Level 0) ontology of the MAP is based on self-describing **_holons_** and _**holon relationships**_. Every holon is both part of a larger whole (itself a holon) and a container for other holons. In other words, every holon is both a part and a whole. Every object in the MAP is an instance of a holon. Every relationship in the MAP is an instance of a holon relationship. At this abstract level, holons and relationships form a node/link structure (graph) that supports navigation, search, visualization, modification and composition. 
+_**Holonic Structure**_ --  The base (Level 0) ontology of the MAP is based on self-describing **_holons_** and _**holon relationships**_. Every holon is both part of a larger whole (itself a holon) and a container for other holons. In other words, every holon is both a part and a whole. Every object in the MAP is an instance of a holon. Every relationship in the MAP is an instance of a holon relationship. At this abstract level, holons and relationships form a node/link structure (graph) that supports navigation, search, visualization, modification and composition. 
 
 
 
