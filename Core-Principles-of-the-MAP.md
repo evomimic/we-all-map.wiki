@@ -4,11 +4,9 @@ _**Holonic Structure**_ --  The base (Level 0) ontology of the MAP is based on s
 
 
 
-_**Self-Organizing**_ -- The MAP is intended to foster the emergence and evolution of _self-organizing structures_. Unlike _designed systems_ where the concepts and relationships in the system are fixed and determined by the designer, the MAP allows new structures and new relationships to be created and relationships to be formed and dissolved. This has a profound impact on the design of MAP. Living organisms must be capable of detecting, making sense of, interacting with, and sometimes defending themselves against novel phenomenon they haven't previously encountered. Evolution is open-ended
+_**Self-Organizing**_ -- The MAP is intended to foster the emergence and evolution of _self-organizing structures_. Unlike _designed systems_ where the concepts and relationships in the system are fixed and determined by the designer, the MAP allows new structures and relationships to be to be formed and dissolved. This has a profound impact on the design of MAP. 
 
-
-
-__**Self-Describing**__ -- holons and holon relationships carry their own descriptions. 
+__**Self-Describing**__ This follows directly from the _self-organizing_ principle. Living organisms must be capable of detecting, making sense of, interacting with, and sometimes defending themselves against novel phenomenon they haven't previously encountered. Accordingly, the MAP must support sense-making, meaning-making, and choice-making within and between agents without a priori knowledge of each other's existence. Thus holons and holon relationships carry their own descriptions.
 
 __**Omni-Centric**__ -- Each holon is the root of its own holarchy. From the perspective of that holon, it is quite literally the center of the universe -- and the same is true for every other holon. The MAP adopts this omni-centric perspective. This is a radically different assumption from the self-centric perspective of the overwhelming preponderance of applications that exist today. 
 
