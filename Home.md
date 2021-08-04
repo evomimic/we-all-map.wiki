@@ -8,8 +8,8 @@ This project is devoted to manifesting the _Memetic Activation Platform_ (MAP) i
 
 ## What is the MAP?
 * A _computing and application services platform_ in service to evolutionaries 
-* A platform that enables the emergence of new _**planetary enterprises**_. Where each _enterprise_ is:  
-  *    Shaped by a consciously selected _**memetic signature**_
+* A platform that enables the emergence of new _**planetary enterprises**_. Where each _enterprise_:  
+  *    Is shaped by a consciously selected _**memetic signature**_
   *    Consists of _**globally interconnected autonomous, self-organizing organizations and individuals**_ explicitly aligned to the memetic signature of the enterprise
 *    Focused on manifesting the shift to a world that works for all, with reverence for nature as a deep source of learning, where no one is left out and everyone has a role to play.
 
