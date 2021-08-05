@@ -20,6 +20,6 @@ __**Personal-Information-Stewardship**__ --  individuals are the stewards of the
 
 __**Transparency**__ -- Collaboration, cooperation, and co-creation rely on transparent sharing of information. 
 
-There is a natural tension between these last two principles. Per *Primacy of the Individual*, each individual is free and empowered by the MAP to find their own balance point between privacy and transparency and they can adjust this balance point over time. 
+There is a natural tension between these last two principles. The more I hide myself in a relationship, the less available I am for co-creation. Being more open makes more of me available to a relationship while also being more vulnerable. Per *Primacy of the Individual*, each individual is free and empowered by the MAP to find their own balance point between privacy and transparency and they can adjust this balance point over time. 
 
 __**Pull-rather-than-Push**__ -- This principle follows from *Primacy-of-the-Individual*. Just as individuals determine _whether_ or _how_ _they share their information with others_, individuals also determine **_whether, what and how others can share information with them_**. This principle does not prohibit all push notifications, because individuals can choose to subscribe to such notifications. But the MAP design is intended to enforce the principle that all notifications honor the preferences set by the individual.
