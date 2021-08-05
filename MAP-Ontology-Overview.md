@@ -12,7 +12,7 @@ The self-describing aspect of this layer of the ontology also supports the defin
 
 For more details on this layer of the ontology, see [Level 0 Ontology: Holons](https://github.com/evomimic/we-all-map/wiki/Level-0-Ontology:-Holons).
 
-## Level 1 Agents, Services, Memes, Resources
+## Level 1 Agents, Memes, Services and Resources
 For more details on this layer of the ontology, see [Ontology Level 1: Agents, Memes, Services and Resources](https://github.com/evomimic/we-all-map/wiki/Level-1-Ontology:-Agents,-Services,-Memes,-Resources)
 
 ## Level 2+ Specializations of Level 1+ 
