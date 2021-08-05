@@ -6,7 +6,7 @@ The result (so far) is a layered ontology that is highly abstract at its core an
 ![](https://github.com/evomimic/we-all-map/blob/master/images/LayeredOntology.png)
 
 ## Level 0 Holons
-![](https://github.com/evomimic/we-all-map/blob/master/images/HolonOntology.png)
+
 
 ## Level 1 Agents, Services, Memes, Resources
 ![](https://github.com/evomimic/we-all-map/blob/master/images/MAP-ServiceOntology.png)
