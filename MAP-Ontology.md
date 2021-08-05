@@ -5,7 +5,7 @@ The result (so far) is a layered ontology that is highly abstract at its core an
 
 ![](https://github.com/evomimic/we-all-map/blob/master/images/LayeredOntology.png)
 
-## Level 0 Holons
+## Level 0: Holons
 In conventional applications, the concepts manipulated by the application (e.g., customers, orders, chat messages, notifications, etc.) are determined by the application's designer. Since the MAP is trying to foster the emergence of novel structures created by an open-ended set of designers, such _a priori_ limitations are unacceptable. So this foundational layer provides the abstractions that allows new object types to be created and defined in terms of very basic structures -- holons, holon collections and holon relationships. Every object in the MAP is either a holon, holon relationship or holon collection. Importantly, holons and holon relationships are _**self-describing**_. Such descriptions specify the properties of the holon, actions (methods) offered by the holon and the relationships that holon participates in. This allows software agents to make sense of and to interact with new objects discovered _in the wild_ (i.e., not anticipated by the designer of the agent). 
 
 The self-describing aspect of this layer of the ontology also supports the definition of Visualizers that allow visual presentation and manipulation of MAP objects, based solely on their descriptions. This is described in detail in the discussion of the [MAP Presentation Tier](https://github.com/evomimic/we-all-map/wiki/MAP-Presentation-Tier).
