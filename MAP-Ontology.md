@@ -10,6 +10,8 @@ In conventional applications, the concepts manipulated by the application (e.g.,
 
 The self-describing aspect of this layer of the ontology also supports the definition of Visualizers that allow visual presentation and manipulation of MAP objects, based solely on their descriptions. This is described in detail in the discussion of the [MAP Presentation Tier](https://github.com/evomimic/we-all-map/wiki/MAP-Presentation-Tier).
 
+For more details on this layer of the ontology, see [Level 0 Ontology: Holons](https://github.com/evomimic/we-all-map/wiki/Level-0-Ontology:-Holons).
+
 ## Level 1 Agents, Services, Memes, Resources
 
 
