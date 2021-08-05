@@ -1,0 +1,1 @@
+![](https://github.com/evomimic/we-all-map/blob/master/images/HolonOntology.png)
