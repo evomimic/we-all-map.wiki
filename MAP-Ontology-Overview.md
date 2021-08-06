@@ -1,5 +1,5 @@
 # Ontology Layers
-A key inspiration for the MAP Ontology came from Mansoor Vakili's observations on complexity, fractals and living systems. Simply stated, our universe (and even a single cell) is unfathomably complex. But this complexity arises from the fractal application of basic principles. If our description of a thing is complex, then we have failed to penetrate to the underlying principles. This led me on a journey to consider what are the core principles which, if fractally, applied can inform the self-organizing, emergent conscious economy.
+Inspiration for the MAP Ontology came from a number of sources. Mansoor Vakili's observations on complexity, fractals and living systems. Simply stated, our universe (and even a single cell) is unfathomably complex. But this complexity arises from the fractal application of basic principles. If our description of a thing is complex, then we have failed to penetrate to the underlying principles. This led me on a journey to consider what are the core principles which, if fractally, applied can inform the self-organizing, emergent conscious economy.
 
 The result (so far) is a layered ontology that is highly abstract at its core and progressively becomes more concrete. 
 
@@ -15,14 +15,17 @@ For more details on this layer of the ontology, see [Level 0 Ontology: Holons](h
 ## Level 1: Agents, Memes, Services and Resources
 This layer builds on Level 0, i.e., each L1 type is an instance of _holon_type_, each L1 instance is a _holon instance_, and each relationship between L1 instances is a _holon relationship_.
 
-The four sub-ontologies defined at Level 1 aspire to  complete.
 
-**Agents** -- An agent is defined as _any entity with the capacity to sense and respond to its environment_. This is a very broad definition that encompasses the _physical_ (quarks, atoms, molecules, planets, galaxies), the _biological_ (cells, mitochondria, organs, plants, insects, fungi, humans, etc.) and the _memetic_ (software containers, bots, organizations, enterprises and economies) all related holarchically.  
 
-**Memes** -- A meme is defined (by Richard Dawkins, who coined the term) as _a self-replicating, mutating and re-combining unit of culture carrying ideas, symbols, or practices that can be transmitted from one mind to another through writing, speech, gestures, rituals, or other imitable phenomena_. Note that this definition is far broader than the popular concept of meme as an image with an, often humorous text overlay. The replication power of a meme depends upon its fidelity (ability to be copied accurately, fecundity (propensity to be copied frequently, and longevity (the tendency to continue to be copied over a long span of time).
 
-  
+**Agents** -- The MAP adopts holochain's _agent-centric_ (as opposed to data-centric) computing approach, while expanding its concept of an agent. In holochain, an agent is basically a _computing node_. The MAP defines an agent as _any entity with the capacity to sense and respond to its environment_. This is a very broad definition that encompasses the _physical_ (quarks, atoms, molecules, planets, galaxies), the _biological_ (cells, mitochondria, organs, plants, insects, fungi, humans, etc.) and the _memetic_ (software containers, bots, holochain nodes, organizations, enterprises and economies) all related holarchically.  
 
+**Memes** -- A meme is defined (by Richard Dawkins, who coined the term) as _a self-replicating, mutating and re-combining unit of culture carrying ideas, symbols, or practices that can be transmitted from one mind to another through writing, speech, gestures, rituals, or other imitable phenomena_. Note that this definition is far broader than the popular concept of meme as an image with an accompanying text overlay. The replication power of a meme depends upon its **fidelity** (ability to be copied accurately, **fecundity** (propensity to be copied frequently, and **longevity** (the tendency to continue to be copied over a long span of time). The MAP vision is to provide the technical basis for evolving a sharable, de-centralized **global meme pool** that is co-created and stewarded by thought leaders around the world. Memes are the bases for sense-making and meaning-making. 
+
+**Services** -- _Agents_ offer _services_ that support _the flow and transformation of resources to/from other Agents for mutual benefit_. 
+
+
+**Resources** -- 
 
 For more details on this layer of the ontology, see [Ontology Level 1: Agents, Memes, Services and Resources](https://github.com/evomimic/we-all-map/wiki/Level-1-Ontology:-Agents,-Services,-Memes,-Resources)
 
